@@ -1,6 +1,17 @@
-This section explains how orion is being test.
+This section explains how orion is being tested.
 
 #### Official test vectors
 - RFC 4231 test vectors for HMAC
 - NIST CAVP HMACVS test vectors (Only test cases where the tag length matches the digest size)
--
+- RFC 5869 test vectors for HKDF
+- RFC 7914 test vectors for PBKDF2
+
+#### Custom test vectors
+- Custom test vector for PBKDF2. These test vectors have been generated with the
+[cryptography.io](https://cryptography.io/en/latest/) Python package. More information [here](https://github.com/brycx/PBKDF2-HMAC-SHA2-Test-Vectors).
+
+#### Fuzzing
+orion is fuzzed using libFuzzer through cargo-fuzz. Fuzzing is done both to detect
+unwanted behavior but also verify the results. Right now, orion is fuzzed along with
+[*ring*](https://github.com/briansmith/ring) to see if the results that orion produces
+match those that *ring* does.
