@@ -1,26 +1,38 @@
-This section explains how orion is being tested.
+#### rustc:
+orion is always tested with the _**latest** stable and nightly_ Rust versions.
 
-#### Official test vectors
-- RFC 4231 test vectors for HMAC
-- NIST CAVP HMACVS test vectors (Only test cases where the MAC length matches the digest size)
-- KeccakCodePackage test vectors for cSHAKE
-- RFC 8439 test vectors for ChaCha20, Poly1305 and ChaCha20Poly1305.
+#### Official test vectors:
+- **HMAC**: [RFC 4231](https://tools.ietf.org/html/rfc4231)
+- **cSHAKE**: [KeccakCodePackage](https://keccak.team/software.html)
+- **ChaCha20**: [RFC 8439](https://tools.ietf.org/html/rfc8439)
+- **Poly1305**: [RFC 8439](https://tools.ietf.org/html/rfc8439)
+- **ChaCha20Poly1305**: [RFC 8439](https://tools.ietf.org/html/rfc8439)
 
-#### Custom test vectors
-- Custom test vectors for PBKDF2. These test vectors have been generated with the
+#### Custom test vectors:
+- **PBKDF2**: These test vectors have been generated with the
 [cryptography.io](https://cryptography.io/en/latest/) Python package. More information [here](https://github.com/brycx/Test-Vector-Generation).
-- Test vectors from [here](https://www.kullo.net/blog/hkdf-sha-512-test-vectors/) for HKDF.
-- Custom test vectors for HKDF. These test vectors have been generated with the
-[cryptography.io](https://cryptography.io/en/latest/) Python package. More information [here](https://github.com/brycx/Test-Vector-Generation).
+- **HKDF**: Test vectors from [here](https://www.kullo.net/blog/hkdf-sha-512-test-vectors/). Other test vectors from [here](https://github.com/brycx/Test-Vector-Generation).
 
-#### Other test vectors
-- OpenSSL test vectors for Poly1305 that [*ring* uses](https://github.com/briansmith/ring/blob/master/src/poly1305_test.txt).
-- BoringSSL test vectors for ChaCha20 and ChaCha20Poly1305.
-- Monocypher [test vectors](https://github.com/LoupVaillant/Monocypher/blob/master/tests/vectors/poly1305) for Poly1305.
-- Wycheproof test vectors for ChaCha20Poly1305.
+
+#### Other test vectors:
+- **Poly1305**: Monocypher [test vectors](https://github.com/LoupVaillant/Monocypher/blob/master/tests/vectors/poly1305). OpenSSL test vectors for Poly1305 that [*ring* uses](https://github.com/briansmith/ring/blob/master/src/poly1305_test.txt).
+- **ChaCha20**: [BoringSSL](https://boringssl.googlesource.com/boringssl/+/master/crypto/chacha/chacha_test.cc) test vectors.
+- **ChaCha20Poly1305**: [BoringSSL](https://boringssl.googlesource.com/boringssl/+/master/crypto/cipher_extra/test/chacha20_poly1305_tests.txt) test vectors. [Wycheproof](https://github.com/google/wycheproof) test vectors.
+- **HChaCha20**: [Monocypher](https://github.com/LoupVaillant/Monocypher/tree/master/tests/gen) test vectors.
+- **XChaCha20**: [draft RFC](https://github.com/bikeshedders/xchacha-rfc/blob/master/) test vectors.
+- **XChaCha20Poly1305**: [sodiumoxide](https://github.com/sodiumoxide/sodiumoxide/blob/master/src/crypto/aead/xchacha20poly1305_ietf.rs) test vectors. [BoringSSL](https://boringssl.googlesource.com/boringssl/+/master/crypto/cipher_extra/test/xchacha20_poly1305_tests.txt) test vectors.
 
 #### Fuzzing
-orion is fuzzed using libFuzzer through cargo-fuzz. Fuzzing is done both to detect
-unwanted behavior but also verify the results. Right now, orion is fuzzed along with
-[*ring*](https://github.com/briansmith/ring) (amongst others) to see if the results that orion produces
-match those that *ring* does.
+orion is fuzzed using libFuzzer through [cargo-fuzz](https://github.com/rust-fuzz/cargo-fuzz). Fuzzing is done both to detect
+unwanted behavior but also verify results. Below is a list of other libraries that are used to cross-check the results that orion produces:
+
+- **HMAC**: [ring](https://github.com/briansmith/ring).
+- **HKDF**: [ring](https://github.com/briansmith/ring).
+- **PBKDF2**: [ring](https://github.com/briansmith/ring).
+- **cSHAKE**: [sp800-185](https://github.com/quininer/sp800-185).
+- **Poly1305**: [rust-crypto](https://github.com/DaGenix/rust-crypto).
+- **ChaCha20**: [chacha](https://github.com/PeterReid/chacha).
+- **ChaCha20Poly1305**: [ring](https://github.com/briansmith/ring).
+- **HChaCha20**: None currently.
+- **XChaCha20**: [chacha](https://github.com/PeterReid/chacha).
+- **XChaCha20Poly1305**: None currently.
