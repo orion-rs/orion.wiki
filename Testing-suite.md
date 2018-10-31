@@ -1,4 +1,4 @@
-#### rustc:
+#### Rust version:
 orion is always tested with the _**latest** stable and nightly_ Rust versions.
 
 #### Official test vectors:
