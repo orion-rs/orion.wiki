@@ -2,11 +2,11 @@
 orion is always tested with the _**latest** stable and nightly_ Rust versions.
 
 #### Official test vectors:
-- **HMAC**: [RFC 4231](https://tools.ietf.org/html/rfc4231)
-- **cSHAKE**: [KeccakCodePackage](https://keccak.team/software.html)
-- **ChaCha20**: [RFC 8439](https://tools.ietf.org/html/rfc8439)
-- **Poly1305**: [RFC 8439](https://tools.ietf.org/html/rfc8439)
-- **ChaCha20Poly1305**: [RFC 8439](https://tools.ietf.org/html/rfc8439)
+- **HMAC**: [RFC 4231](https://tools.ietf.org/html/rfc4231).
+- **cSHAKE**: [KeccakCodePackage](https://keccak.team/software.html).
+- **ChaCha20**: [RFC 8439](https://tools.ietf.org/html/rfc8439).
+- **Poly1305**: [RFC 8439](https://tools.ietf.org/html/rfc8439).
+- **ChaCha20Poly1305**: [RFC 8439](https://tools.ietf.org/html/rfc8439).
 
 #### Custom test vectors:
 - **PBKDF2**: These test vectors have been generated with the
@@ -15,7 +15,7 @@ orion is always tested with the _**latest** stable and nightly_ Rust versions.
 
 
 #### Other test vectors:
-- **Poly1305**: Monocypher [test vectors](https://github.com/LoupVaillant/Monocypher/blob/master/tests/vectors/poly1305). OpenSSL test vectors for Poly1305 that [*ring* uses](https://github.com/briansmith/ring/blob/master/src/poly1305_test.txt).
+- **Poly1305**: [Monocypher]((https://github.com/LoupVaillant/Monocypher/blob/master/tests/vectors/poly1305) test vectors. OpenSSL test vectors that [*ring* uses](https://github.com/briansmith/ring/blob/master/src/poly1305_test.txt).
 - **ChaCha20**: [BoringSSL](https://boringssl.googlesource.com/boringssl/+/master/crypto/chacha/chacha_test.cc) test vectors.
 - **ChaCha20Poly1305**: [BoringSSL](https://boringssl.googlesource.com/boringssl/+/master/crypto/cipher_extra/test/chacha20_poly1305_tests.txt) test vectors. [Wycheproof](https://github.com/google/wycheproof) test vectors.
 - **HChaCha20**: [Monocypher](https://github.com/LoupVaillant/Monocypher/tree/master/tests/gen) test vectors.

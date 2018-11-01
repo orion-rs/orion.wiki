@@ -1,19 +1,19 @@
 This section explains what libraries orion depends on and what they are used for.
 
-* #### [subtle](https://github.com/dalek-cryptography/subtle)
+#### [subtle](https://github.com/dalek-cryptography/subtle)
 subtle is used for constant-time comparisons. subtle is also used in [curve25519-dalek](https://github.com/dalek-cryptography/curve25519-dalek) which has been [independently audited](https://github.com/dalek-cryptography/x25519-dalek#warnings).
 
-* #### [byteorder](https://github.com/BurntSushi/byteorder)
+#### [byteorder](https://github.com/BurntSushi/byteorder)
 byteorder is used for endianness converison.
 
-* #### [rand](https://github.com/rust-random/rand)
+#### [rand](https://github.com/rust-random/rand)
 rand is used to provide a CSPRNG through randomness provided by the [operating system](https://docs.rs/rand/0.5.5/rand/rngs/struct.OsRng.html).
 
-* #### [seckey](https://github.com/quininer/seckey)
+#### [seckey](https://github.com/quininer/seckey)
 seckey is used to wipe sensitive memory.
 
-* ### [sha2](https://github.com/RustCrypto/hashes)
+#### [sha2](https://github.com/RustCrypto/hashes)
 sha2 provides a SHA512 implementation.
 
-* ### [tiny-keccak](https://github.com/debris/tiny-keccak)
+#### [tiny-keccak](https://github.com/debris/tiny-keccak)
 tiny-keccak provides a Keccak permutation.

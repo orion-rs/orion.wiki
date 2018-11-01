@@ -1,12 +1,13 @@
 This section has security-relevant information regarding orion.
 
 #### Memory:
-orion has a best-effort approach to wiping sensitive memory. However, there are known
+orion has a best-effort approach to wiping sensitive memory. There are known
 obstacles for ensuring effective memory wiping using Rust (from [zeroize](https://github.com/iqlusioninc/crates/tree/master/zeroize)):
 > However, be aware that Rust's current memory semantics (e.g. move) can leave copies of data in memory, and there isn't presently a good solution for ensuring all copies of data on the stack are properly cleared.
 
-orion makes no attempts to avoid sensitive memory being written to the system
-swap space either.
+Due to such limitations, orion offers no guarantees that all sensitive memory is
+wiped. orion also makes no attempts to avoid sensitive memory being written to the system
+swap space.
 
 #### Side-channel attacks:
 orion only aims to protect against timing-based side-channel vulnerabilities.
