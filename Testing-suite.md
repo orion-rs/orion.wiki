@@ -1,5 +1,16 @@
-#### Rust version:
+#### Minimum Supported Rust Version (MSRV):
 orion is always tested with the _**latest** stable and nightly_ Rust versions.
+
+#### Continuous Integration (CI):
+The entire test suite is run with [Travis CI](https://travis-ci.org/brycx/orion) using latest stable and nightly Rust. On nightly Rust, all tests (except for doctests) are run with AddressSanitizer(with ODR violation detection disabled) and LeakSanitizer.
+
+For LeakSanitizer to be more effective, the `opt-level` for tests are set to `1` in `Cargo.toml` via. `[profile.dev]`. MemorySanitizer and ThreadSanitizer are not included when testing. [See rust-san](https://github.com/japaric/rust-san) for more information.
+
+orion is also tested with targets `thumbv7em-none-eabihf`(to ensure building as `no_std` works) and `i686-unknown-linux-gnu`.
+
+On stable Rust, [cargo-audit](https://github.com/RustSec/cargo-audit) is used to check for dependencies with reported vulnerabilities.
+
+Automated code coverage is provided by [tarpaulin](https://github.com/xd009642/tarpaulin) and [Codecov](https://codecov.io/gh/brycx/orion).
 
 #### Official test vectors:
 - **HMAC**: [RFC 4231](https://tools.ietf.org/html/rfc4231).
