@@ -41,9 +41,9 @@ unwanted behavior but also verify results. Below is a list of other libraries th
 - **HKDF**: [ring](https://github.com/briansmith/ring).
 - **PBKDF2**: [ring](https://github.com/briansmith/ring).
 - **cSHAKE**: [sp800-185](https://github.com/quininer/sp800-185).
-- **Poly1305**: [rust-crypto](https://github.com/DaGenix/rust-crypto).
+- **Poly1305**: [sodiumoxide](https://github.com/sodiumoxide/sodiumoxide) (binding to libsodium).
 - **ChaCha20**: [chacha](https://github.com/PeterReid/chacha).
 - **ChaCha20Poly1305**: [ring](https://github.com/briansmith/ring).
 - **HChaCha20**: None currently.
 - **XChaCha20**: [chacha](https://github.com/PeterReid/chacha).
-- **XChaCha20Poly1305**: None currently.
+- **XChaCha20Poly1305**: [sodiumoxide](https://github.com/sodiumoxide/sodiumoxide) (binding to libsodium).
