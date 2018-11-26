@@ -17,7 +17,7 @@ There are several traits that are important to implement, when a type is holding
 
 - `Drop`: This trait is the `SecretKey`'s destructor. As soon as it goes out of scope, `Drop` zeroes out the sensitive data located in the field `value` of `SecretKey`. Relevant information on this [in the Security section](https://github.com/brycx/orion/wiki/Security).
 
-- `PartialEq`: This trait is implemented for `SecretKey` to ensure that, whenever `SecretKey` is compared with another object of that type, the comparison will happen in constant-time. As such, if someone were to unknowingly try to insecurely compare, for example to authentication tags: `A == B`, this would not result in a timing vulnerability. This is mainly implemented for misuse-resistance, as most modules already provide a secure verification function.
+- `PartialEq`: This trait is implemented for `SecretKey` to ensure that, whenever `SecretKey` is compared with another object of that type, the comparison will happen in constant-time. As such, if someone were to unknowingly try to insecurely compare, for example two authentication tags: `A == B`, this would not result in a timing vulnerability. This is mainly implemented for misuse-resistance, as most modules already provide a secure verification function.
 
 - `Debug`: This trait is implemented in a way that makes it much harder for sensitive data in `SecretKey` to be leaked into logs. Should someone try to print the data contained in `SecretKey`, it would display `SecretKey {***OMITTED***}` instead of the actual data in the `value` field.
 
