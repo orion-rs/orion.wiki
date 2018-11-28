@@ -29,7 +29,7 @@ Automated code coverage is provided by [tarpaulin](https://github.com/xd009642/t
 
 
 #### Other test vectors:
-- **Poly1305**: [Monocypher](https://github.com/LoupVaillant/Monocypher/blob/master/tests/vectors/poly1305) test vectors. OpenSSL test vectors that [*ring* uses](https://github.com/briansmith/ring/blob/master/src/poly1305_test.txt).
+- **Poly1305**: [Monocypher](https://github.com/LoupVaillant/Monocypher/blob/master/tests/vectors/poly1305) test vectors. [BoringSSL](https://boringssl.googlesource.com/boringssl/+/master/crypto/poly1305/poly1305_tests.txt) test vectors.
 - **ChaCha20**: [BoringSSL](https://boringssl.googlesource.com/boringssl/+/master/crypto/chacha/chacha_test.cc) test vectors.
 - **ChaCha20Poly1305**: [BoringSSL](https://boringssl.googlesource.com/boringssl/+/master/crypto/cipher_extra/test/chacha20_poly1305_tests.txt) test vectors. [Wycheproof](https://github.com/google/wycheproof) test vectors.
 - **HChaCha20**: [Monocypher](https://github.com/LoupVaillant/Monocypher/tree/master/tests/gen) test vectors.
