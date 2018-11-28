@@ -8,8 +8,9 @@ For LeakSanitizer to be more effective, the `opt-level` for tests are set to `1`
 
 orion is also tested with targets:
 - `thumbv7em-none-eabihf` (to ensure building as `no_std` works)
-- `i686-unknown-linux-gnu`
+- `i686-unknown-linux-gnu` (32-bit)
 - `x86_64-apple-darwin` (OSX)
+- `mips64-unknown-linux-gnuabi64` (Big-endian)
 
 On stable Rust, [cargo-audit](https://github.com/RustSec/cargo-audit) is used to check for dependencies with reported vulnerabilities.
 
