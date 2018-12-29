@@ -28,9 +28,9 @@ y = total unsafe code found in the crate
 
 Functions  Expressions  Impls  Traits  Methods  Dependency
 
-0/0        0/0          0/0    0/0     0/0        orion v0.10.0 (***omitted***)
+0/0        0/0          0/0    0/0     0/0        orion v0.12.0 (***omitted***)
 0/1        214/224      0/0    0/0     0/0      ☢ ├── byteorder v1.2.7
-0/0        12/12        14/14  1/1     3/3      ☢ ├── clear_on_drop v0.2.3
+0/0        14/14        14/14  1/1     3/3      ☢ ├── clear_on_drop v0.2.3
                                                   │   [build-dependencies]
 0/0        4/162        0/2    0/0     0/4      ☢ │   └── cc v1.0.25
 0/0        69/69        0/0    0/0     0/0      ☢ ├── rand v0.6.1
@@ -54,31 +54,15 @@ Functions  Expressions  Impls  Traits  Methods  Dependency
 0/0        47/47        0/0    0/0     0/0      ☢ │       └── rand_core v0.3.0
                                                   │   [build-dependencies]
 0/0        0/0          0/0    0/0     0/0        │   └── rustc_version v0.2.3
-0/0        10/10        0/0    0/0     0/0      ☢ ├── sha2 v0.8.0
-1/1        2/2          0/0    0/0     0/0      ☢ │   ├── block-buffer v0.7.0
-0/0        0/0          0/0    0/0     0/0        │   │   ├── block-padding v0.1.2
-0/0        10/10        0/0    0/0     0/0      ☢ │   │   │   └── byte-tools v0.3.0
-0/0        10/10        0/0    0/0     0/0      ☢ │   │   ├── byte-tools v0.3.0
-0/1        214/224      0/0    0/0     0/0      ☢ │   │   ├── byteorder v1.2.7
-1/1        198/198      18/18  8/8     5/5      ☢ │   │   └── generic-array v0.12.0
-0/0        51/51        0/0    0/0     0/0      ☢ │   │       └── typenum v1.10.0
-0/0        0/0          0/0    0/0     0/0        │   ├── digest v0.8.0
-1/1        198/198      18/18  8/8     5/5      ☢ │   │   └── generic-array v0.12.0
-0/0        0/0          0/0    0/0     0/0        │   ├── fake-simd v0.1.2
-0/0        0/0          0/0    0/0     0/0        │   └── opaque-debug v0.2.1
-                                                  │   [dev-dependencies]
-0/0        0/0          0/0    0/0     0/0        │   └── digest v0.8.0
-0/0        1/1          0/0    0/0     0/0      ☢ ├── subtle v1.0.0
+0/0        1/1          0/0    0/0     0/0      ☢ ├── subtle v2.0.0
 0/0        13/13        0/0    0/0     0/0      ☢ └── tiny-keccak v1.4.2
 0/0        0/0          0/0    0/0     0/0            └── crunchy v0.1.6
                                                   [dev-dependencies]
 0/0        0/0          0/0    0/0     0/0        ├── hex v0.3.2
-0/2        0/374        0/12   0/4     0/0        └── ring v0.13.5
-0/1        0/6          0/1    0/0     0/0            ├── lazy_static v1.2.0
-0/0        0/0          0/0    0/0     0/0            ├── libc v0.2.44
-0/0        0/0          0/0    0/0     0/0            └── untrusted v0.6.2
-                                                      [build-dependencies]
-0/0        4/162        0/2    0/0     0/4      ☢     └── cc v1.0.25
+0/0        0/5          0/0    0/0     0/0        └── serde_json v1.0.33
+0/0        0/1          0/0    0/0     0/0            ├── itoa v0.4.3
+0/15       0/38         0/0    0/0     0/2            ├── ryu v0.2.7
+0/0        0/0          0/0    0/0     0/0            └── serde v1.0.82
 
 ```
 
