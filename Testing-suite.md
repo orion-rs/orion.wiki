@@ -17,7 +17,7 @@ On stable Rust, [cargo-audit](https://github.com/RustSec/cargo-audit) is used to
 Automated code coverage is provided by [tarpaulin](https://github.com/xd009642/tarpaulin) and [Codecov](https://codecov.io/gh/brycx/orion).
 
 #### Official test vectors:
-- **HMAC**: [RFC 4231](https://tools.ietf.org/html/rfc4231).
+- **HMAC**: [RFC 4231](https://tools.ietf.org/html/rfc4231). NIST CAVP test vectors.
 - **cSHAKE**: [KeccakCodePackage](https://keccak.team/software.html).
 - **ChaCha20**: [RFC 8439](https://tools.ietf.org/html/rfc8439).
 - **Poly1305**: [RFC 8439](https://tools.ietf.org/html/rfc8439).
