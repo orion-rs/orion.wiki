@@ -12,8 +12,5 @@ rand is used to provide a CSPRNG through randomness provided by the [operating s
 #### [clear_on_drop](https://github.com/cesarb/clear_on_drop)
 clear_on_drop is used to wipe sensitive memory. clear_on_drop is also used in [curve25519-dalek](https://github.com/dalek-cryptography/curve25519-dalek) which has been [independently audited](https://github.com/dalek-cryptography/x25519-dalek#warnings).
 
-#### [sha2](https://github.com/RustCrypto/hashes)
-sha2 provides a SHA512 implementation.
-
 #### [tiny-keccak](https://github.com/debris/tiny-keccak)
 tiny-keccak provides a Keccak permutation.

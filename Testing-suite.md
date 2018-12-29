@@ -22,6 +22,8 @@ Automated code coverage is provided by [tarpaulin](https://github.com/xd009642/t
 - **ChaCha20**: [RFC 8439](https://tools.ietf.org/html/rfc8439).
 - **Poly1305**: [RFC 8439](https://tools.ietf.org/html/rfc8439).
 - **ChaCha20Poly1305**: [RFC 8439](https://tools.ietf.org/html/rfc8439).
+- **BLAKE2b**: [KAT test vectors](https://github.com/BLAKE2/BLAKE2/tree/master/testvectors).
+- **SHA512**: NIST CAVP test vectors.
 
 #### Custom test vectors:
 - **PBKDF2**: These test vectors have been generated with the
@@ -51,3 +53,5 @@ unwanted behavior but also verify results. Below is a list of other libraries th
 - **HChaCha20**: None currently.
 - **XChaCha20**: [chacha](https://github.com/PeterReid/chacha).
 - **XChaCha20Poly1305**: [sodiumoxide](https://github.com/sodiumoxide/sodiumoxide) (binding to libsodium).
+- **BLAKE2b**: [blake2-rfc](https://github.com/cesarb/blake2-rfc).
+- **SHA512**: [ring](https://github.com/briansmith/ring).
