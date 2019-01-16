@@ -28,32 +28,14 @@ y = total unsafe code found in the crate
 
 Functions  Expressions  Impls  Traits  Methods  Dependency
 
-0/0        0/0          0/0    0/0     0/0        orion v0.12.0 (***omitted***)
+0/0        0/0          0/0    0/0     0/0        orion v0.12.1 (**omitted**)
 0/1        214/224      0/0    0/0     0/0      ☢ ├── byteorder v1.2.7
 0/0        14/14        14/14  1/1     3/3      ☢ ├── clear_on_drop v0.2.3
                                                   │   [build-dependencies]
 0/0        4/162        0/2    0/0     0/4      ☢ │   └── cc v1.0.25
-0/0        69/69        0/0    0/0     0/0      ☢ ├── rand v0.6.1
+0/0        12/40        0/0    0/0     0/0      ☢ ├── rand_os v0.1.1
 0/0        0/0          0/0    0/0     0/0        │   ├── libc v0.2.44
-0/0        0/0          0/0    0/0     0/0        │   ├── rand_chacha v0.1.0
-0/0        47/47        0/0    0/0     0/0      ☢ │   │   └── rand_core v0.3.0
-                                                  │   │   [build-dependencies]
-0/0        0/0          0/0    0/0     0/0        │   │   └── rustc_version v0.2.3
-0/0        0/0          0/0    0/0     0/0        │   │       └── semver v0.9.0
-0/0        0/0          0/0    0/0     0/0        │   │           └── semver-parser v0.7.0
-0/0        47/47        0/0    0/0     0/0      ☢ │   ├── rand_core v0.3.0
-0/0        58/58        0/0    0/0     0/0      ☢ │   ├── rand_hc v0.1.0
-0/0        47/47        0/0    0/0     0/0      ☢ │   │   └── rand_core v0.3.0
-0/0        12/12        0/0    0/0     0/0      ☢ │   ├── rand_isaac v0.1.0
-0/0        47/47        0/0    0/0     0/0      ☢ │   │   └── rand_core v0.3.0
-0/0        12/12        0/0    0/0     0/0      ☢ │   ├── rand_pcg v0.1.1
-0/0        47/47        0/0    0/0     0/0      ☢ │   │   └── rand_core v0.3.0
-                                                  │   │   [build-dependencies]
-0/0        0/0          0/0    0/0     0/0        │   │   └── rustc_version v0.2.3
-0/0        6/6          0/0    0/0     0/0      ☢ │   └── rand_xorshift v0.1.0
-0/0        47/47        0/0    0/0     0/0      ☢ │       └── rand_core v0.3.0
-                                                  │   [build-dependencies]
-0/0        0/0          0/0    0/0     0/0        │   └── rustc_version v0.2.3
+0/0        47/47        0/0    0/0     0/0      ☢ │   └── rand_core v0.3.0
 0/0        1/1          0/0    0/0     0/0      ☢ ├── subtle v2.0.0
 0/0        13/13        0/0    0/0     0/0      ☢ └── tiny-keccak v1.4.2
 0/0        0/0          0/0    0/0     0/0            └── crunchy v0.1.6
@@ -62,7 +44,7 @@ Functions  Expressions  Impls  Traits  Methods  Dependency
 0/0        0/5          0/0    0/0     0/0        └── serde_json v1.0.33
 0/0        0/1          0/0    0/0     0/0            ├── itoa v0.4.3
 0/15       0/38         0/0    0/0     0/2            ├── ryu v0.2.7
-0/0        0/0          0/0    0/0     0/0            └── serde v1.0.82
+0/0        0/0          0/0    0/0     0/0            └── serde v1.0.83
 
 ```
 
