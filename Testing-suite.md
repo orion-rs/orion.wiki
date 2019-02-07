@@ -40,8 +40,9 @@ Automated code coverage is provided by [tarpaulin](https://github.com/xd009642/t
 - **XChaCha20Poly1305**: [sodiumoxide](https://github.com/sodiumoxide/sodiumoxide/blob/master/src/crypto/aead/xchacha20poly1305_ietf.rs) test vectors. [BoringSSL](https://boringssl.googlesource.com/boringssl/+/master/crypto/cipher_extra/test/xchacha20_poly1305_tests.txt) test vectors.
 
 #### Fuzzing
-orion is fuzzed using libFuzzer through [cargo-fuzz](https://github.com/rust-fuzz/cargo-fuzz). Fuzzing is done both to detect
-unwanted behavior but also verify results. Below is a list of other libraries that are used to cross-check the results that orion produces:
+orion is fuzzed using either [cargo-fuzz](https://github.com/rust-fuzz/cargo-fuzz) or [honggfuzz-rs](https://github.com/rust-fuzz/honggfuzz-rs) in [orion-fuzz](https://github.com/brycx/orion-fuzz). 
+
+Fuzzing is done both to detect unwanted behavior but also verify results. Below is a list of other libraries that are used to cross-check the results that orion produces:
 
 - **HMAC**: [ring](https://github.com/briansmith/ring).
 - **HKDF**: [ring](https://github.com/briansmith/ring).
