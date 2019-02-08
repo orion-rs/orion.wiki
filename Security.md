@@ -28,16 +28,14 @@ y = total unsafe code found in the crate
 
 Functions  Expressions  Impls  Traits  Methods  Dependency
 
-0/0        0/0          0/0    0/0     0/0        orion v0.12.5 (**omitted**)
-0/0        14/14        14/14  1/1     3/3      ☢ ├── clear_on_drop v0.2.3
-                                                  │   [build-dependencies]
-0/0        4/162        0/2    0/0     0/4      ☢ │   └── cc v1.0.28
+0/0        0/0          0/0    0/0     0/0        orion v0.12.6 (**omitted**)
 0/0        12/40        0/0    0/0     0/0      ☢ ├── rand_os v0.1.2
 0/0        0/0          0/0    0/0     0/0        │   ├── libc v0.2.48
 0/0        47/47        0/0    0/0     0/0      ☢ │   └── rand_core v0.4.0
 0/0        1/1          0/0    0/0     0/0      ☢ ├── subtle v2.0.0
-0/0        13/13        0/0    0/0     0/0      ☢ └── tiny-keccak v1.4.2
-0/0        0/0          0/0    0/0     0/0            └── crunchy v0.1.6
+0/0        13/13        0/0    0/0     0/0      ☢ ├── tiny-keccak v1.4.2
+0/0        0/0          0/0    0/0     0/0        │   └── crunchy v0.1.6
+0/0        5/5          0/0    0/0     0/0      ☢ └── zeroize v0.5.2
                                                   [dev-dependencies]
 0/0        0/0          0/0    0/0     0/0        ├── hex v0.3.2
 0/0        0/0          0/0    0/0     0/0        ├── quickcheck v0.8.0
