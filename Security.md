@@ -28,7 +28,7 @@ y = total unsafe code found in the crate
 
 Functions  Expressions  Impls  Traits  Methods  Dependency
 
-0/0        0/0          0/0    0/0     0/0        orion v0.12.6 (**omitted**)
+0/0        0/0          0/0    0/0     0/0        orion v0.13.0 (**omitted**)
 0/0        12/40        0/0    0/0     0/0      ☢ ├── rand_os v0.1.2
 0/0        0/0          0/0    0/0     0/0        │   ├── libc v0.2.48
 0/0        47/47        0/0    0/0     0/0      ☢ │   └── rand_core v0.4.0
