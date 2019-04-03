@@ -37,3 +37,9 @@ These are the functions that the `SecretKey` in the high-level API implements:
 - `get_length()`: A simple function that returns the length of the data contained in the `value` field of `SecretKey`.
 
 - `generate()`: This lets a user initialize a `SecretKey` object by generating it using a CSPRNG with a provided length. This is offered in case users need longer keys than the default 256 bit.
+
+### Errors
+
+orions approach to error-handling has been taken directly from [*ring*](https://github.com/briansmith/ring). By using an opaque error type we avoid leaking sensitive information as much as possible.
+
+Most of the time an error is returned, the cause of this will also be rather obvious to the user. Situations like trying to finalize a streaming state twice without resetting it first, using invalid key sizes, etc. This is another reason as to why a single error type approach is used.
