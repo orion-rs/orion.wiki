@@ -24,7 +24,7 @@ Automated code coverage is provided by [tarpaulin](https://github.com/xd009642/t
 - **ChaCha20**: [RFC 8439](https://tools.ietf.org/html/rfc8439).
 - **Poly1305**: [RFC 8439](https://tools.ietf.org/html/rfc8439).
 - **ChaCha20Poly1305**: [RFC 8439](https://tools.ietf.org/html/rfc8439).
-- **BLAKE2b**: [KAT test vectors](https://github.com/BLAKE2/BLAKE2/tree/master/testvectors).
+- **BLAKE2b**: [KAT](https://github.com/BLAKE2/BLAKE2/tree/master/testvectors) test vectors. [OpenSSL](https://github.com/openssl/openssl/blob/2d0b44126763f989a4cbffbffe9d0c7518158bb7/test/evptests.txt) test vectors.
 - **SHA512**: NIST CAVP test vectors.
 
 #### Custom test vectors:
@@ -49,10 +49,9 @@ Fuzzing is done both to detect unwanted behavior but also verify results. Below 
 - **HMAC**: [ring](https://github.com/briansmith/ring).
 - **HKDF**: [ring](https://github.com/briansmith/ring).
 - **PBKDF2**: [ring](https://github.com/briansmith/ring).
-- **cSHAKE**: [sp800-185](https://github.com/quininer/sp800-185).
 - **Poly1305**: [sodiumoxide](https://github.com/sodiumoxide/sodiumoxide) (binding to libsodium).
 - **ChaCha20**: [chacha](https://github.com/PeterReid/chacha).
-- **ChaCha20Poly1305**: [ring](https://github.com/briansmith/ring).
+- **ChaCha20Poly1305**: [sodiumoxide](https://github.com/sodiumoxide/sodiumoxide) (binding to libsodium).
 - **HChaCha20**: None currently.
 - **XChaCha20**: [chacha](https://github.com/PeterReid/chacha).
 - **XChaCha20Poly1305**: [sodiumoxide](https://github.com/sodiumoxide/sodiumoxide) (binding to libsodium).

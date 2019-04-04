@@ -8,6 +8,3 @@ rand_os is used to provide a CSPRNG through randomness provided by the [operatin
 
 #### [zeroize](https://github.com/iqlusioninc/crates/tree/master/zeroize)
 zeroize is used to wipe sensitive memory.
-
-#### [tiny-keccak](https://github.com/debris/tiny-keccak)
-tiny-keccak provides a Keccak permutation.
