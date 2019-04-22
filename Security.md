@@ -1,5 +1,10 @@
 This section has security-relevant information regarding orion.
 
+#### Release and codegen options
+It is assumed that when using orion, it is done so using `release` mode. `debug` mode is not supported, since it can impact things such as constant-time execution.
+
+orion must __never__ be used with `opt-level = 0`, as this will, in most cases, result in variable time execution.
+
 #### Memory:
 orion has a best-effort approach to wiping sensitive memory. There are known
 obstacles for ensuring effective memory wiping using Rust (from [zeroize](https://github.com/iqlusioninc/crates/tree/master/zeroize)):
