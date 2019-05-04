@@ -38,15 +38,11 @@ Symbols:
 
 Functions  Expressions  Impls  Traits  Methods  Dependency
 
-0/0        0/0          0/0    0/0     0/0      🔒  orion 0.13.1
-0/0        12/40        0/0    0/0     0/0      ☢️  ├── rand_os 0.1.2
-0/0        0/0          0/0    0/0     0/0      ❓  │   ├── libc 0.2.48
-0/0        47/47        0/0    0/0     0/0      ☢️  │   └── rand_core 0.4.0
-0/0        1/1          0/0    0/0     0/0      ☢️  ├── subtle 2.0.0
-0/0        13/13        0/0    0/0     0/0      ☢️  ├── tiny-keccak 1.4.2
-0/0        0/0          0/0    0/0     0/0      ❓  │   └── crunchy 0.1.6
-0/0        5/5          0/0    0/0     0/0      ☢️  └── zeroize 0.5.2
-
+0/0        0/0          0/0    0/0     0/0      🔒  orion 0.14.0
+0/0        5/53         0/0    0/0     0/0      ☢️  ├── getrandom 0.1.2
+2/2        0/0          0/0    0/0     0/0      ☢️  │   └── libc 0.2.53
+0/0        1/1          0/0    0/0     0/0      ☢️  ├── subtle 2.1.0
+0/0        5/5          0/0    0/0     0/0      ☢️  └── zeroize 0.6.0
 ```
 
 These metrics were made using [cargo-geiger](https://crates.io/crates/cargo-geiger).
