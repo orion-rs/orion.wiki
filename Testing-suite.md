@@ -13,6 +13,7 @@ orion is also tested with targets:
 - `mips64-unknown-linux-gnuabi64` (Big-endian)
 - `i686-pc-windows-msvc` (Windows, Visual Studio 2017)
 - `x86_64-pc-windows-msvc` (Windows, Visual Studio 2017)
+- `wasm32-unknown-unknown` (WebAssembly)
 
 On stable Rust, [cargo-audit](https://github.com/RustSec/cargo-audit) is used to check for dependencies with reported vulnerabilities.
 
