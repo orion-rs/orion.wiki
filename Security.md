@@ -32,17 +32,18 @@ Metric output format: x/y
     y = total unsafe code found in the crate
 
 Symbols: 
-    🔒 = No `unsafe` usage found, declares #![forbid(unsafe_code)]
-    ❓ = No `unsafe` usage found, missing #![forbid(unsafe_code)]
-    ☢️  = `unsafe` usage found
+    :) = No `unsafe` usage found, declares #![forbid(unsafe_code)]
+    ?  = No `unsafe` usage found, missing #![forbid(unsafe_code)]
+    !  = `unsafe` usage found
 
 Functions  Expressions  Impls  Traits  Methods  Dependency
 
-0/0        0/0          0/0    0/0     0/0      🔒  orion 0.14.0
-0/0        5/53         0/0    0/0     0/0      ☢️  ├── getrandom 0.1.2
-2/2        0/0          0/0    0/0     0/0      ☢️  │   └── libc 0.2.53
-0/0        1/1          0/0    0/0     0/0      ☢️  ├── subtle 2.1.0
-0/0        5/5          0/0    0/0     0/0      ☢️  └── zeroize 0.6.0
+0/0        0/0          0/0    0/0     0/0      :) orion 0.14.4
+4/4        73/75        0/0    0/0     1/1      !  ├── getrandom 0.1.10
+0/0        0/0          0/0    0/0     0/0      ?  │   ├── cfg-if 0.1.9
+2/2        24/24        0/0    0/0     5/11     !  │   └── libc 0.2.62
+0/0        1/1          0/0    0/0     0/0      !  ├── subtle 2.1.1
+0/0        2/2          0/0    0/0     0/0      !  └── zeroize 0.10.0
 ```
 
 These metrics were made using [cargo-geiger](https://crates.io/crates/cargo-geiger).
