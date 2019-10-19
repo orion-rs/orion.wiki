@@ -60,4 +60,4 @@ Fuzzing is done both to detect unwanted behavior but also verify results. Below 
 - **SHA512**: [ring](https://github.com/briansmith/ring).
 
 #### Testing for timing-based side-channel vulnerabilities
-orion is tested in CI, to ensure that relevant parts execute in constant-time. These tests use [dudect](https://eprint.iacr.org/2016/1123.pdf) and can be found in [orion-dudect](https://github.com/brycx/orion-dudect).
+orion is tested in CI, to ensure that relevant parts execute in constant-time. These tests use [dudect](https://eprint.iacr.org/2016/1123.pdf) and can be found in [orion-dudect](https://github.com/brycx/orion-dudect). orion is also tested for constant-time execution with WASM at [orion-sidefuzz](https://github.com/brycx/orion-sidefuzz).
