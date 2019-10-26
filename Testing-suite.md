@@ -1,6 +1,3 @@
-#### Minimum Supported Rust Version (MSRV):
-orion is always tested with the _**latest** stable and nightly_ Rust versions.
-
 #### Continuous Integration (CI):
 The entire test suite is run with [Travis CI](https://travis-ci.org/brycx/orion) using latest stable and nightly Rust. On nightly Rust (with the `nightly` feature both enabled and not), all tests (except for doctests) are run with AddressSanitizer(with ODR violation detection disabled) and LeakSanitizer.
 
