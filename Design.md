@@ -34,7 +34,7 @@ These are the functions that the `SecretKey` in the high-level API implements:
 
 - `unprotected_as_bytes()`: This function returns the data in the `value` field of `SecretKey` as a byte slice. It is called unprotected because a user could copy the returned byte slice and save it elsewhere, without any of the protections that `SecretKey` offers. The documentation warns about the use of this and the name has been selected to hopefully nudge users towards not using this function, unless strictly necessary.
 
-- `get_length()`: A simple function that returns the length of the data contained in the `value` field of `SecretKey`.
+- `len()`: A simple function that returns the length of the data contained in the `value` field of `SecretKey`.
 
 - `generate()`: This lets a user initialize a `SecretKey` object by generating it using a CSPRNG with a provided length. This is offered in case users need longer keys than the default 256 bit.
 
