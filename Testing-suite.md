@@ -17,7 +17,7 @@ On stable Rust, [cargo-audit](https://github.com/RustSec/cargo-audit) is used to
 Automated code coverage is provided by [tarpaulin](https://github.com/xd009642/tarpaulin) and [Codecov](https://codecov.io/gh/brycx/orion).
 
 #### Official test vectors:
-- **HMAC**: [RFC 4231](https://tools.ietf.org/html/rfc4231). NIST CAVP test vectors.
+- **HMAC**: [RFC 4231](https://tools.ietf.org/html/rfc4231). NIST CAVP test vectors. [Wycheproof](https://github.com/google/wycheproof) test vectors.
 - **cSHAKE**: [KeccakCodePackage](https://keccak.team/software.html).
 - **ChaCha20**: [RFC 8439](https://tools.ietf.org/html/rfc8439).
 - **Poly1305**: [RFC 8439](https://tools.ietf.org/html/rfc8439).
@@ -28,7 +28,7 @@ Automated code coverage is provided by [tarpaulin](https://github.com/xd009642/t
 #### Custom test vectors:
 - **PBKDF2**: These test vectors have been generated with the
 [cryptography.io](https://cryptography.io/en/latest/) Python package. More information [here](https://github.com/brycx/Test-Vector-Generation).
-- **HKDF**: Test vectors from [here](https://www.kullo.net/blog/hkdf-sha-512-test-vectors/). Other test vectors from [here](https://github.com/brycx/Test-Vector-Generation).
+- **HKDF**: Test vectors from [here](https://www.kullo.net/blog/hkdf-sha-512-test-vectors/). Other test vectors from [here](https://github.com/brycx/Test-Vector-Generation). [Wycheproof](https://github.com/google/wycheproof) test vectors.
 
 
 #### Other test vectors:
@@ -37,7 +37,7 @@ Automated code coverage is provided by [tarpaulin](https://github.com/xd009642/t
 - **ChaCha20Poly1305**: [BoringSSL](https://boringssl.googlesource.com/boringssl/+/master/crypto/cipher_extra/test/chacha20_poly1305_tests.txt) test vectors. [Wycheproof](https://github.com/google/wycheproof) test vectors.
 - **HChaCha20**: [Monocypher](https://github.com/LoupVaillant/Monocypher/tree/master/tests/gen) test vectors.
 - **XChaCha20**: [draft RFC](https://github.com/bikeshedders/xchacha-rfc/blob/master/) test vectors.
-- **XChaCha20Poly1305**: [sodiumoxide](https://github.com/sodiumoxide/sodiumoxide/blob/master/src/crypto/aead/xchacha20poly1305_ietf.rs) test vectors. [BoringSSL](https://boringssl.googlesource.com/boringssl/+/master/crypto/cipher_extra/test/xchacha20_poly1305_tests.txt) test vectors.
+- **XChaCha20Poly1305**: [sodiumoxide](https://github.com/sodiumoxide/sodiumoxide/blob/master/src/crypto/aead/xchacha20poly1305_ietf.rs) test vectors. [BoringSSL](https://boringssl.googlesource.com/boringssl/+/master/crypto/cipher_extra/test/xchacha20_poly1305_tests.txt) test vectors. [Wycheproof](https://github.com/google/wycheproof) test vectors.
 
 #### Fuzzing
 orion is fuzzed using [honggfuzz-rs](https://github.com/rust-fuzz/honggfuzz-rs) in [orion-fuzz](https://github.com/brycx/orion-fuzz). 
