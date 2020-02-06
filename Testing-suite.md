@@ -18,7 +18,6 @@ Automated code coverage is provided by [tarpaulin](https://github.com/xd009642/t
 
 #### Official test vectors:
 - **HMAC**: [RFC 4231](https://tools.ietf.org/html/rfc4231). NIST CAVP test vectors. [Wycheproof](https://github.com/google/wycheproof) test vectors.
-- **cSHAKE**: [KeccakCodePackage](https://keccak.team/software.html).
 - **ChaCha20**: [RFC 8439](https://tools.ietf.org/html/rfc8439).
 - **Poly1305**: [RFC 8439](https://tools.ietf.org/html/rfc8439).
 - **ChaCha20Poly1305**: [RFC 8439](https://tools.ietf.org/html/rfc8439).
@@ -35,9 +34,10 @@ Automated code coverage is provided by [tarpaulin](https://github.com/xd009642/t
 - **Poly1305**: [Monocypher](https://github.com/LoupVaillant/Monocypher/blob/master/tests/vectors/poly1305) test vectors. [BoringSSL](https://boringssl.googlesource.com/boringssl/+/master/crypto/poly1305/poly1305_tests.txt) test vectors.
 - **ChaCha20**: [BoringSSL](https://boringssl.googlesource.com/boringssl/+/master/crypto/chacha/chacha_test.cc) test vectors.
 - **ChaCha20Poly1305**: [BoringSSL](https://boringssl.googlesource.com/boringssl/+/master/crypto/cipher_extra/test/chacha20_poly1305_tests.txt) test vectors. [Wycheproof](https://github.com/google/wycheproof) test vectors.
-- **HChaCha20**: [Monocypher](https://github.com/LoupVaillant/Monocypher/tree/master/tests/gen) test vectors.
+- **HChaCha20**: [Monocypher](https://github.com/LoupVaillant/Monocypher/tree/master/tests/gen) generated test vectors.
 - **XChaCha20**: [draft RFC](https://github.com/bikeshedders/xchacha-rfc/blob/master/) test vectors.
 - **XChaCha20Poly1305**: [sodiumoxide](https://github.com/sodiumoxide/sodiumoxide/blob/master/src/crypto/aead/xchacha20poly1305_ietf.rs) test vectors. [BoringSSL](https://boringssl.googlesource.com/boringssl/+/master/crypto/cipher_extra/test/xchacha20_poly1305_tests.txt) test vectors. [Wycheproof](https://github.com/google/wycheproof) test vectors.
+- **Argon2i**: [Monocypher](https://github.com/LoupVaillant/Monocypher/tree/master/tests/gen) generated test vectors. [PyNaCl](https://github.com/pyca/pynacl) test vectors. [Reference implementation](https://github.com/P-H-C/phc-winner-argon2/) generated test vectors.
 
 #### Fuzzing
 orion is fuzzed using [honggfuzz-rs](https://github.com/rust-fuzz/honggfuzz-rs) in [orion-fuzz](https://github.com/brycx/orion-fuzz). 
@@ -55,6 +55,7 @@ Fuzzing is done both to detect unwanted behavior but also verify results. Below 
 - **XChaCha20Poly1305**: [sodiumoxide](https://github.com/sodiumoxide/sodiumoxide) (binding to libsodium).
 - **BLAKE2b**: [blake2-rfc](https://github.com/cesarb/blake2-rfc).
 - **SHA512**: [ring](https://github.com/briansmith/ring).
+- **Argon2i**: [rust-argon2](https://github.com/sru-systems/rust-argon2).
 
 #### Testing for timing-based side-channel vulnerabilities
 orion is tested in CI, to ensure that relevant parts execute in constant-time. These tests use [dudect](https://eprint.iacr.org/2016/1123.pdf) and can be found in [orion-dudect](https://github.com/brycx/orion-dudect). orion is also tested for constant-time execution with WASM at [orion-sidefuzz](https://github.com/brycx/orion-sidefuzz).
