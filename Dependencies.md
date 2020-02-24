@@ -4,7 +4,7 @@ This section explains what libraries orion depends on and what they are used for
 subtle is used for constant-time comparisons.
 
 #### [getrandom](https://github.com/rust-random/getrandom)
-getrandom is used to provide a CSPRNG through randomness provided by the [operating system](https://docs.rs/getrandom/0.1.2/getrandom/).
+getrandom is used to provide a CSPRNG through randomness provided by the [operating system](https://docs.rs/getrandom/).
 
 #### [zeroize](https://github.com/iqlusioninc/crates/tree/master/zeroize)
 zeroize is used to wipe sensitive memory.
