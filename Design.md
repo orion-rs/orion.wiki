@@ -2,7 +2,7 @@ This section explains some design related topics of orion and how orion is built
 
 
 ### Types
-The types that orion uses have mostly been an inspiration based upon
+The types that orion uses have mostly been based upon
 how [sodiumoxide](https://github.com/sodiumoxide/sodiumoxide) and [Mundane](https://github.com/google/mundane) use types.
 
 Types are used extensively in the high-level API and this section gives an overview of how a type that could hold sensitive data might be implemented.
@@ -13,7 +13,7 @@ orion uses the same approach to opaque types as those [described by Mundane](htt
 Specifically, in the high-level interface, the type `SecretKey` has a private field named `value`, which is only accessible from the methods and traits that `SecretKey` implements.
 
 #### Traits:
-There are several traits that are important to implement when a type is holding sensitive data or otherwise needs extra protection, to avoid a user accidentally misusing it. These are the traits that the `SecretKey` in the high-level API implements:
+Several traits are important to implement when a type is holding sensitive data or otherwise needs extra protection, to avoid a user accidentally misusing it. These are the traits that the `SecretKey` in the high-level API implements:
 
 - `Drop`: This trait is the `SecretKey`'s destructor. As soon as it goes out of scope, `Drop` zeroes out the sensitive data located in the field `value` of `SecretKey`. Relevant information on this [in the Security section](https://github.com/brycx/orion/wiki/Security).
 

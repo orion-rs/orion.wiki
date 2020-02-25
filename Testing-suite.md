@@ -1,7 +1,7 @@
 #### Continuous Integration (CI):
 The entire test suite is run with [Travis CI](https://travis-ci.org/brycx/orion) using latest stable and nightly Rust. On nightly Rust (with the `nightly` feature both enabled and not), all tests (except for doctests) are run with AddressSanitizer(with ODR violation detection disabled) and LeakSanitizer.
 
-For LeakSanitizer to be more effective, the `opt-level` for tests are set to `1` in `Cargo.toml` via. `[profile.dev]`. MemorySanitizer and ThreadSanitizer are not included when testing. [See rust-san](https://github.com/japaric/rust-san) for more information.
+For LeakSanitizer to be more effective, the `opt-level` for tests is set to `1` in `Cargo.toml` via. `[profile.dev]`. MemorySanitizer and ThreadSanitizer are not included when testing. [See rust-san](https://github.com/japaric/rust-san) for more information.
 
 orion is also tested with targets:
 - `thumbv7em-none-eabihf` (to ensure building as `no_std` works)
