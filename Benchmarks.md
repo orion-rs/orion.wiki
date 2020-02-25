@@ -22,7 +22,7 @@ The following benchmarks were run with:
 | PBKDF2-HMAC-SHA512 (10000 iter., 64 bytes output)     | N/A            | 7.3014    | N/A                |
 | Argon2i (3 iter., 32 bytes output, 128 KiB memory)    | N/A            | 0.20473   | 0.5962598          |
 
-##### Raspberry Pi Model B V1.1
+##### Raspberry Pi 2 Model B V1.1
 
 | Algorithm                                             | Input (KiB)    | Time (ms) | Throughput (MiB/s) |
 | ----------------------------------------------------- | :-------------:| :--------:| ------------------:|
