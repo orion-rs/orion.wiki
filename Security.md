@@ -38,12 +38,15 @@ Symbols:
 
 Functions  Expressions  Impls  Traits  Methods  Dependency
 
-0/0        0/0          0/0    0/0     0/0      :) orion 0.14.4
-4/4        73/75        0/0    0/0     1/1      !  ├── getrandom 0.1.10
-0/0        0/0          0/0    0/0     0/0      ?  │   ├── cfg-if 0.1.9
-2/2        24/24        0/0    0/0     5/11     !  │   └── libc 0.2.62
-0/0        1/1          0/0    0/0     0/0      !  ├── subtle 2.1.1
-0/0        2/2          0/0    0/0     0/0      !  └── zeroize 0.10.0
+0/0        0/0          0/0    0/0     0/0      :) orion 0.15.0
+0/0        0/0          0/0    0/0     0/0      :) ├── base64 0.11.0
+2/4        50/150       1/1    0/0     3/3      !  ├── getrandom 0.1.14
+0/0        0/0          0/0    0/0     0/0      ?  │   ├── cfg-if 0.1.10
+2/2        73/95        0/0    0/0     5/11     !  │   └── libc 0.2.67
+0/0        4/4          0/0    0/0     0/0      !  ├── subtle 2.2.2
+0/0        2/2          0/0    0/0     0/0      !  └── zeroize 1.1.0
+
+4/6        129/251      1/1    0/0     8/14   
 ```
 
 These metrics were made using [cargo-geiger](https://crates.io/crates/cargo-geiger).
