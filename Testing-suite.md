@@ -1,5 +1,5 @@
 #### Continuous Integration (CI):
-The entire test suite is run with [Travis CI](https://travis-ci.org/brycx/orion) using latest stable and nightly Rust. On nightly Rust (with the `nightly` feature both enabled and not), all tests (except for doctests) are run with AddressSanitizer(with ODR violation detection disabled) and LeakSanitizer.
+The entire test suite is run with GitHub Actions using latest stable and nightly Rust. On nightly Rust (with the `nightly` feature both enabled and not), all tests (except for doctests) are run with AddressSanitizer(with ODR violation detection disabled) and LeakSanitizer.
 
 For LeakSanitizer to be more effective, the `opt-level` for tests is set to `1` in `Cargo.toml` via. `[profile.dev]`. MemorySanitizer and ThreadSanitizer are not included when testing. [See rust-san](https://github.com/japaric/rust-san) for more information.
 
@@ -8,8 +8,8 @@ orion is also tested with targets:
 - `i686-unknown-linux-gnu` (32-bit)
 - `x86_64-apple-darwin` (OSX)
 - `mips64-unknown-linux-gnuabi64` (Big-endian)
-- `i686-pc-windows-msvc` (Windows, Visual Studio 2017)
-- `x86_64-pc-windows-msvc` (Windows, Visual Studio 2017)
+- `armv7-unknown-linux-gnueabihf`
+- `x86_64-pc-windows-msvc` (Windows, Visual Studio 2019)
 - `wasm32-unknown-unknown` (WebAssembly)
 
 On stable Rust, [cargo-audit](https://github.com/RustSec/cargo-audit) is used to check for dependencies with reported vulnerabilities.
