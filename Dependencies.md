@@ -9,5 +9,5 @@ getrandom is used to provide a CSPRNG through randomness provided by the [operat
 #### [zeroize](https://github.com/iqlusioninc/crates/tree/master/zeroize)
 zeroize is used to wipe sensitive memory.
 
-#### [base64](https://github.com/marshallpierce/rust-base64)
-base64 is used to encode password hashes when hashing with Argon2i. 
+#### [ct-codecs](https://github.com/jedisct1/rust-ct-codecs)
+ct-codecs is used to encode password hashes when hashing with Argon2i. 
