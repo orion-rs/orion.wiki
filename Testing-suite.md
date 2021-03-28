@@ -40,7 +40,7 @@ Automated code coverage is provided by [tarpaulin](https://github.com/xd009642/t
 - **Argon2i**: [Monocypher](https://github.com/LoupVaillant/Monocypher/tree/master/tests/gen) generated test vectors. [PyNaCl](https://github.com/pyca/pynacl) test vectors. [Reference implementation](https://github.com/P-H-C/phc-winner-argon2/) generated test vectors.
 
 #### Fuzzing
-orion is fuzzed using [honggfuzz-rs](https://github.com/rust-fuzz/honggfuzz-rs) in [orion-fuzz](https://github.com/brycx/orion-fuzz). 
+orion is fuzzed using [honggfuzz-rs](https://github.com/rust-fuzz/honggfuzz-rs) in [orion-fuzz](https://github.com/orion-rs/orion-fuzz). 
 
 Fuzzing is done both to detect unwanted behavior but also verify results. Below is a list of other libraries that are used to cross-check the results that orion produces:
 
@@ -58,4 +58,4 @@ Fuzzing is done both to detect unwanted behavior but also verify results. Below 
 - **Argon2i**: [rust-argon2](https://github.com/sru-systems/rust-argon2).
 
 #### Testing for timing-based side-channel vulnerabilities
-orion is tested in CI, to ensure that relevant parts execute in constant-time. These tests use [dudect](https://eprint.iacr.org/2016/1123.pdf) and can be found in [orion-dudect](https://github.com/brycx/orion-dudect). orion is also tested for constant-time execution with WASM at [orion-sidefuzz](https://github.com/brycx/orion-sidefuzz).
+orion is tested in CI, to ensure that relevant parts execute in constant-time. These tests use [dudect](https://eprint.iacr.org/2016/1123.pdf) and can be found in [orion-dudect](https://github.com/orion-rs/orion-dudect). orion is also tested for constant-time execution with WASM at [orion-sidefuzz](https://github.com/orion-rs/orion-sidefuzz).
