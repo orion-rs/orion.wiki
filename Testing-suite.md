@@ -1,4 +1,4 @@
-#### Continuous Integration (CI):
+#### Continuous Integration (CI)
 The entire test suite is run with GitHub Actions using latest stable and nightly Rust. On nightly Rust (with the `nightly` feature both enabled and not), all tests (except for doctests) are run with AddressSanitizer(with ODR violation detection disabled) and LeakSanitizer.
 
 For LeakSanitizer to be more effective, the `opt-level` for tests is set to `1` in `Cargo.toml` via. `[profile.dev]`. MemorySanitizer and ThreadSanitizer are not included when testing. [See rust-san](https://github.com/japaric/rust-san) for more information.
@@ -16,7 +16,7 @@ On stable Rust, [cargo-audit](https://github.com/RustSec/cargo-audit) is used to
 
 Automated code coverage is provided by [tarpaulin](https://github.com/xd009642/tarpaulin) and [Codecov](https://codecov.io/gh/brycx/orion).
 
-#### Official test vectors:
+#### Official test vectors
 - **HMAC**: [RFC 4231](https://tools.ietf.org/html/rfc4231). NIST CAVP test vectors. [Wycheproof](https://github.com/google/wycheproof) test vectors.
 - **ChaCha20**: [RFC 8439](https://tools.ietf.org/html/rfc8439).
 - **Poly1305**: [RFC 8439](https://tools.ietf.org/html/rfc8439).
@@ -24,13 +24,13 @@ Automated code coverage is provided by [tarpaulin](https://github.com/xd009642/t
 - **BLAKE2b**: [KAT](https://github.com/BLAKE2/BLAKE2/tree/master/testvectors) test vectors. [OpenSSL](https://github.com/openssl/openssl/blob/2d0b44126763f989a4cbffbffe9d0c7518158bb7/test/evptests.txt) test vectors.
 - **SHA512**: NIST CAVP test vectors.
 
-#### Custom test vectors:
+#### Custom test vectors
 - **PBKDF2**: These test vectors have been generated with the
 [cryptography.io](https://cryptography.io/en/latest/) Python package. More information [here](https://github.com/brycx/Test-Vector-Generation).
 - **HKDF**: Test vectors from [here](https://www.kullo.net/blog/hkdf-sha-512-test-vectors/). Other test vectors from [here](https://github.com/brycx/Test-Vector-Generation). [Wycheproof](https://github.com/google/wycheproof) test vectors.
 
 
-#### Other test vectors:
+#### Other test vectors
 - **Poly1305**: [Monocypher](https://github.com/LoupVaillant/Monocypher/blob/master/tests/vectors/poly1305) test vectors. [BoringSSL](https://boringssl.googlesource.com/boringssl/+/master/crypto/poly1305/poly1305_tests.txt) test vectors.
 - **ChaCha20**: [BoringSSL](https://boringssl.googlesource.com/boringssl/+/master/crypto/chacha/chacha_test.cc) test vectors.
 - **ChaCha20Poly1305**: [BoringSSL](https://boringssl.googlesource.com/boringssl/+/master/crypto/cipher_extra/test/chacha20_poly1305_tests.txt) test vectors. [Wycheproof](https://github.com/google/wycheproof) test vectors.

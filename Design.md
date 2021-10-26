@@ -7,12 +7,12 @@ how [sodiumoxide](https://github.com/sodiumoxide/sodiumoxide) and [Mundane](http
 
 Types are used extensively in the high-level API and this section gives an overview of how a type that could hold sensitive data might be implemented.
 
-#### Opaque types:
+#### Opaque types
 orion uses the same approach to opaque types as those [described by Mundane](https://github.com/google/mundane/blob/master/DESIGN.md#opaque-types). Types are represented through a struct, where data is kept in a private field to limit access.
 
 Specifically, in the high-level interface, the type `SecretKey` has a private field named `value`, which is only accessible from the methods and traits that `SecretKey` implements.
 
-#### Traits:
+#### Traits
 Several traits are important to implement when a type is holding sensitive data or otherwise needs extra protection, to avoid a user accidentally misusing it. These are the traits that the `SecretKey` in the high-level API implements:
 
 - `Drop`: This trait is the `SecretKey`'s destructor. As soon as it goes out of scope, `Drop` zeroes out the sensitive data located in the field `value` of `SecretKey`. Relevant information on this [in the Security section](https://github.com/brycx/orion/wiki/Security).
@@ -24,7 +24,7 @@ Several traits are important to implement when a type is holding sensitive data 
 - `Default`: The `Default` implementation lets a user initialize an object of type `SecretKey` by calling `let key = SecretKey::default();`. This will use a CSPRNG to generate a `SecretKey` of a pre-defined length, which in this case is 256 bits. This is only provided to make it as easy as possible, for the user to use `SecretKey` securely.
 
 
-#### Functions and interfaces:
+#### Functions and interfaces
 
 The functions presented here are what aim to give the minimum amount of access to `SecretKey`, while still offering all the functionality one might need.
 
