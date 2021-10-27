@@ -11,3 +11,6 @@ zeroize is used to wipe sensitive memory.
 
 #### [ct-codecs](https://github.com/jedisct1/rust-ct-codecs)
 ct-codecs is used to encode password hashes when hashing with Argon2i. 
+
+#### [serde](https://github.com/serde-rs/serde)
+Requires the `serde` feature. If enabled, it implements `serde::{Serialize, Deserialize}` for relevant types. This creates a dependency on `serde` *without* its derive feature enabled, and *with* its `alloc` feature enabled.
