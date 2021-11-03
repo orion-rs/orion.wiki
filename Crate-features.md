@@ -1,8 +1,5 @@
-#### [DRAFT]
-
-
 #### `default`
-The default features are always enabled unless specfically disabled. The `default` feature enables the feature `safe_api`.
+The default features are always enabled unless specifically disabled. The `default` feature enables the feature `safe_api`.
 
 Example:
 ```toml
@@ -13,9 +10,9 @@ version = "*" # Replace * with the most recent version
 
 #### `safe_api`
 
-This feature enables the optional dependencies on `getrandom` and `ct-codecs`. `getrandom` is the dependency that allows for secure generation of keys, nonces and other types that require cryptographically strong randomness. `ct-codecs` is used for the high-level API only, whereas `getrandom` also enables hazardous-level functionality.
+This feature enables the optional dependencies on `getrandom` and `ct-codecs`. `getrandom` is the dependency that allows for secure generation of keys, nonces, and other types that require cryptographically strong randomness. `ct-codecs` is used for the high-level API only, whereas `getrandom` also enables hazardous-level functionality.
 
-All functionality that is enabled through the two afroementioned dependencies must be enabled through `safe_api`. In other words, you cannot specify the `getrandom` feature (a different feature for each dependency is automatically generated) to make the `T::generate()` APIs are available for newtypes.
+All functionality that is enabled through the two aforementioned dependencies must be enabled through `safe_api`. In other words, you cannot specify the `getrandom` feature (a different feature for each dependency is automatically generated) to make the `T::generate()` APIs are available for newtypes.
 
 The `safe_api` feature requires access to `std`.
 
@@ -41,7 +38,7 @@ features = ["alloc", "serde"]
 ```
 
 #### `alloc`
-The `alloc` feature is defined for APIs that require heap-allocations, but without the use of `std`. The feature enables the use of Argon2i in `hazardous`, where the user has access to a heap-allocator but not `std`.
+The `alloc` feature is defined for APIs that require heap-allocations but without the use of `std`. The feature enables the use of Argon2i in `hazardous`, where the user has access to a heap-allocator but not `std`.
 
 It is assumed that if `alloc` is enabled, `safe_api` is not.
 
