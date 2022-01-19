@@ -1,14 +1,14 @@
-This section explains some design related topics of orion and how orion is built.
+This section explains some design related topics of Orion and how Orion is built.
 
 
 ### Types
-The types that orion uses have mostly been based upon
+The types that Orion uses have mostly been based upon
 how [sodiumoxide](https://github.com/sodiumoxide/sodiumoxide) and [Mundane](https://github.com/google/mundane) use types.
 
 Types are used extensively in the high-level API and this section gives an overview of how a type that could hold sensitive data might be implemented.
 
 #### Opaque types
-orion uses the same approach to opaque types as those [described by Mundane](https://github.com/google/mundane/blob/master/DESIGN.md#opaque-types). Types are represented through a struct, where data is kept in a private field to limit access.
+Orion uses the same approach to opaque types as those [described by Mundane](https://github.com/google/mundane/blob/master/DESIGN.md#opaque-types). Types are represented through a struct, where data is kept in a private field to limit access.
 
 Specifically, in the high-level interface, the type `SecretKey` has a private field named `value`, which is only accessible from the methods and traits that `SecretKey` implements.
 
@@ -30,7 +30,7 @@ The functions presented here are what aim to give the minimum amount of access t
 
 These are the functions that the `SecretKey` in the high-level API implements:
 
-- `from_slice()`: This lets the user initialize a `SecretKey` object from a slice passed to this function. orion does not zero out the source slice, and a user of orion would have to take care of that themselves.
+- `from_slice()`: This lets the user initialize a `SecretKey` object from a slice passed to this function. Orion does not zero out the source slice, and a user of Orion would have to take care of that themselves.
 
 - `unprotected_as_bytes()`: This function returns the data in the `value` field of `SecretKey` as a byte slice. It is called unprotected because a user could copy the returned byte slice and save it elsewhere, without any of the protections that `SecretKey` offers. The documentation warns about the use of this and the name has been selected to hopefully nudge users towards not using this function, unless strictly necessary.
 
@@ -40,6 +40,6 @@ These are the functions that the `SecretKey` in the high-level API implements:
 
 ### Errors
 
-orions approach to error-handling has been taken directly from [*ring*](https://github.com/briansmith/ring). By using an opaque error type we avoid leaking sensitive information as much as possible.
+Orion's approach to error-handling has been taken directly from [*ring*](https://github.com/briansmith/ring). By using an opaque error type we avoid leaking sensitive information as much as possible.
 
 Most of the time an error is returned, the cause of this will also be rather obvious to the user. Situations like trying to finalize a streaming state twice without resetting it first, using invalid key sizes, etc. This is another reason as to why a single error type approach is used.

@@ -1,10 +1,10 @@
-The following benchmarks provide an overview of the performance that can be expected from orion. If performance is of great
-importance, users are encouraged to benchmark orion on their own systems.
+The following benchmarks provide an overview of the performance that can be expected from Orion. If performance is of great
+importance, users are encouraged to benchmark Orion on their own systems.
 
 The following benchmarks were run with: 
 - Rust version: `rustc 1.56.0 (09c42c458 2021-10-18)`
 - Command: `cargo bench`
-- orion version: `0.16.1`
+- Orion version: `0.16.1`
 
 
 ##### Intel(R) Core(TM) i7-4790K CPU @ 4.00GHz

@@ -1,9 +1,9 @@
 #### Continuous Integration (CI)
-The entire test suite is run with GitHub Actions using latest stable and nightly Rust. On nightly Rust (with the `nightly` feature both enabled and not), all tests (except for doctests) are run with AddressSanitizer(with ODR violation detection disabled) and LeakSanitizer.
+The entire test suite is run with GitHub Actions using the latest stable and nightly Rust. On nightly Rust (with the `nightly` feature both enabled and not), all tests (except for doctests) are run with AddressSanitizer(with ODR violation detection disabled) and LeakSanitizer.
 
 For LeakSanitizer to be more effective, the `opt-level` for tests is set to `1` in `Cargo.toml` via. `[profile.dev]`. MemorySanitizer and ThreadSanitizer are not included when testing. [See rust-san](https://github.com/japaric/rust-san) for more information.
 
-orion is also tested with targets:
+Orion is also tested with targets:
 - `thumbv7em-none-eabihf` (to ensure building as `no_std` works)
 - `i686-unknown-linux-gnu` (32-bit)
 - `x86_64-apple-darwin` (OSX)
@@ -40,9 +40,9 @@ Automated code coverage is provided by [tarpaulin](https://github.com/xd009642/t
 - **Argon2i**: [Monocypher](https://github.com/LoupVaillant/Monocypher/tree/master/tests/gen) generated test vectors. [PyNaCl](https://github.com/pyca/pynacl) test vectors. [Reference implementation](https://github.com/P-H-C/phc-winner-argon2/) generated test vectors.
 
 #### Fuzzing
-orion is fuzzed using [honggfuzz-rs](https://github.com/rust-fuzz/honggfuzz-rs) in [orion-fuzz](https://github.com/orion-rs/orion-fuzz). 
+Orion is fuzzed using [honggfuzz-rs](https://github.com/rust-fuzz/honggfuzz-rs) in [orion-fuzz](https://github.com/orion-rs/orion-fuzz). 
 
-Fuzzing is done both to detect unwanted behavior but also verify results. Below is a list of other libraries that are used to cross-check the results that orion produces:
+Fuzzing is done both to detect unwanted behavior but also verify results. Below is a list of other libraries that are used to cross-check the results that Orion produces:
 
 - **HMAC**: [ring](https://github.com/briansmith/ring).
 - **HKDF**: [ring](https://github.com/briansmith/ring).
@@ -58,4 +58,4 @@ Fuzzing is done both to detect unwanted behavior but also verify results. Below 
 - **Argon2i**: [rust-argon2](https://github.com/sru-systems/rust-argon2).
 
 #### Testing for timing-based side-channel vulnerabilities
-orion is tested in CI, to ensure that relevant parts execute in constant-time. These tests use [dudect](https://eprint.iacr.org/2016/1123.pdf) and can be found in [orion-dudect](https://github.com/orion-rs/orion-dudect). orion is also tested for constant-time execution with WASM at [orion-sidefuzz](https://github.com/orion-rs/orion-sidefuzz).
+Orion is tested in CI, to ensure that relevant parts execute in constant-time. These tests use [dudect](https://eprint.iacr.org/2016/1123.pdf) and can be found in [orion-dudect](https://github.com/orion-rs/orion-dudect). Orion is also tested for constant-time execution with WASM at [orion-sidefuzz](https://github.com/orion-rs/orion-sidefuzz).
