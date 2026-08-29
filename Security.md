@@ -34,22 +34,36 @@ Metric output format: x/y
     x = unsafe code used by the build
     y = total unsafe code found in the crate
 
-Symbols: 
+Symbols:
     :) = No `unsafe` usage found, declares #![forbid(unsafe_code)]
     ?  = No `unsafe` usage found, missing #![forbid(unsafe_code)]
     !  = `unsafe` usage found
 
 Functions  Expressions  Impls  Traits  Methods  Dependency
 
-0/0        0/0          0/0    0/0     0/0      :) orion 0.15.0
-0/0        0/0          0/0    0/0     0/0      :) ├── base64 0.11.0
-2/4        50/150       1/1    0/0     3/3      !  ├── getrandom 0.1.14
-0/0        0/0          0/0    0/0     0/0      ?  │   ├── cfg-if 0.1.10
-2/2        73/95        0/0    0/0     5/11     !  │   └── libc 0.2.67
-0/0        4/4          0/0    0/0     0/0      !  ├── subtle 2.2.2
-0/0        2/2          0/0    0/0     0/0      !  └── zeroize 1.1.0
+0/0        0/0          0/0    0/0     0/0      :) orion 0.18.0
+0/0        0/0          0/0    0/0     0/0      :) ├── ct-codecs 1.1.7
+0/0        0/0          0/0    0/0     0/0      ?  ├── fiat-crypto 0.3.0
+3/7        64/249       0/0    0/0     0/0      !  ├── getrandom 0.4.3
+0/0        0/0          0/0    0/0     0/0      ?  │   ├── cfg-if 1.0.4
+0/93       35/738       2/10   0/0     8/101    !  │   ├── libc 0.2.189
+0/0        0/0          0/0    0/0     0/0      ?  │   └── rand_core 0.10.1
+0/0        0/5          0/0    0/0     0/0      ?  ├── serde 1.0.229
+0/0        0/5          0/0    0/0     0/0      ?  │   ├── serde_core 1.0.229
+0/0        0/0          0/0    0/0     0/0      ?  │   └── serde_derive 1.0.229
+0/0        0/14         0/0    0/0     0/3      ?  │       ├── proc-macro2 1.0.107
+0/0        0/4          0/0    0/0     0/0      ?  │       │   └── unicode-ident 1.0.24
+0/0        0/0          0/0    0/0     0/0      ?  │       ├── quote 1.0.47
+0/0        0/14         0/0    0/0     0/3      ?  │       │   └── proc-macro2 1.0.107
+0/0        0/88         0/3    0/0     0/2      ?  │       └── syn 3.0.4
+0/0        0/14         0/0    0/0     0/3      ?  │           ├── proc-macro2 1.0.107
+0/0        0/0          0/0    0/0     0/0      ?  │           ├── quote 1.0.47
+0/0        0/4          0/0    0/0     0/0      ?  │           └── unicode-ident 1.0.24
+0/0        8/8          0/0    0/0     0/0      !  ├── subtle 2.6.1
+2/2        27/37        0/1    0/0     0/2      !  └── zeroize 1.9.0
+0/0        0/5          0/0    0/0     0/0      ?      └── serde 1.0.229
 
-4/6        129/251      1/1    0/0     8/14   
+5/102      134/1148     2/14   0/0     8/108
 ```
 
 These metrics were made using [cargo-geiger](https://crates.io/crates/cargo-geiger).
