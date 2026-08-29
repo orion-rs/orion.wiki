@@ -1,5 +1,5 @@
 #### `default`
-The default features are always enabled unless specifically disabled. The `default` feature enables the feature `safe_api`.
+The default features are always enabled unless specifically disabled. The `default` feature enables the feature `safe_api + zeroize`.
 
 Example:
 ```toml
@@ -12,7 +12,7 @@ version = "*" # Replace * with the most recent version
 
 This feature enables the optional dependencies on `getrandom` and `ct-codecs`. `getrandom` is the dependency that allows for secure generation of keys, nonces, and other types that require cryptographically strong randomness. `ct-codecs` is used for the high-level API only, whereas `getrandom` also enables hazardous-level functionality.
 
-All functionality that is enabled through the two aforementioned dependencies must be enabled through `safe_api`. In other words, you cannot specify the `getrandom` feature (a different feature for each dependency is automatically generated) to make the `T::generate()` APIs are available for newtypes.
+All functionality that is enabled through the two aforementioned dependencies must be enabled through `safe_api`. In other words, you cannot only specify the `getrandom` feature (a different feature for each dependency is automatically generated) to make the `T::generate()` available for newtypes.
 
 The `safe_api` feature requires access to `std`.
 
@@ -60,3 +60,12 @@ Example:
 version = "*" # Replace * with the most recent version
 default-features = false
 ```
+
+#### `zeroize`
+This features is enabled as part of `default` and is what determines whether or not sensitive key material should be zeroed from memory when it goes out of scope.
+
+#### `experimental`
+These APIs may contain breaking changes in any non SemVer-breaking crate releases.
+
+#### `ct-test`
+This is intended as a testing-only feature, which exposes internal APIs that are tested with `orion-dudect`.
