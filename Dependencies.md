@@ -1,4 +1,4 @@
-This section explains what libraries Orion depends on and what they are used for. To see how much unsafe code is in these dependencies, check the [Security section of the wiki](https://github.com/brycx/orion/wiki/Security).
+This section explains what libraries Orion depends on and what they are used for. To see how much unsafe code is in these dependencies, check the [Security section of the wiki](https://github.com/orion-rs/orion/wiki/Security).
 
 #### [subtle](https://github.com/dalek-cryptography/subtle)
 subtle is used for constant-time comparisons.

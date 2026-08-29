@@ -15,7 +15,7 @@ Specifically, throughout the entire crate, a type `SecretKey = Secret<T>` is imp
 #### Traits
 Several traits are important to implement when a type is holding sensitive data or otherwise needs extra protection, to avoid a user accidentally misusing it. These are the traits that the `SecretKey` in the high-level API implements:
 
-- `Drop`: This trait is the `Secret`'s destructor. As soon as it goes out of scope, `Drop` zeroes out the sensitive data located in the field `value` of `SecretKey`. Relevant information on this [in the Security section](https://github.com/brycx/orion/wiki/Security). Due to missings guarantees in zeroing stack-value, the zeroization is default (opt-out) feature, but the `Drop` impl remains regardless.
+- `Drop`: This trait is the `Secret`'s destructor. As soon as it goes out of scope, `Drop` zeroes out the sensitive data located in the field `value` of `SecretKey`. Relevant information on this [in the Security section](https://github.com/orion-rs/orion/wiki/Security). Due to missings guarantees in zeroing stack-value, the zeroization is default (opt-out) feature, but the `Drop` impl remains regardless.
 
 - `PartialEq`: This trait is implemented for `Secret` to ensure that, whenever `Secret` is compared with another object of that type, the comparison will happen in constant-time. As such, if someone were to unknowingly try to insecurely compare, for example, two authentication tags: `A == B`, this would not result in a timing vulnerability. This is mainly implemented for misuse-resistance, as most modules already provide a secure verification function.
 
